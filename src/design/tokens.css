@@ -1,0 +1,33 @@
+/* ==========================================================
+   CHIPFORGE DESIGN SYSTEM — tokens
+   Single 8-bit look. Every component reads only these
+   variables, so the whole game is themed from this file.
+   ========================================================== */
+:root {
+  --font-pixel: 'Press Start 2P', ui-monospace, monospace;
+  --font-term: 'VT323', ui-monospace, monospace;
+  --g: 20px;            /* board grid unit */
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 24px;
+  --dur-fast: 90ms; --dur: 180ms; --ease-pop: cubic-bezier(.34, 1.56, .64, 1);
+}
+
+/* ---------- 8-bit palette: flat colors, thick black ink, hard shadows ---------- */
+:root {
+  --logo-2: var(--paper);
+  --font-ui: var(--font-pixel);
+  --fs-xs: 8px; --fs-sm: 10px; --fs-md: 12px; --fs-lg: 16px; --fs-xl: 24px;
+  --sky-1: #3a2f8f; --sky-2: #6a5acd;
+  --ink: #0d0b14;
+  --paper: #fcefc9; --paper-2: #e8cf8f;
+  --text: #0d0b14; --text-dim: #6b5a3a; --text-inv: #fcefc9;
+  --primary: #e2382d; --primary-ink: #fff;
+  --accent: #ffb000; --accent-ink: #0d0b14;
+  --ok: #2fb34a; --warn: #ffb000; --danger: #e2382d; --info: #2a7de1;
+  --brick: #c84c0c; --brick-line: #5c1e00;
+  --border-w: 4px; --radius: 0px; --shadow: 4px 4px 0 var(--ink);
+  --bevel: inset -4px -4px 0 rgba(0,0,0,.25), inset 4px 4px 0 rgba(255,255,255,.45);
+  --mat-bg: #1f6e4a; --mat-line: #3f9a6c; --mat-major: #7cc79c; --mat-text: #f4e27a;
+  --wire-lo: #2e3b33; --wire-hi: #ffd23b; --wire-bad: #ff3b3b;
+  --part-body: #222; --part-text: #f4f4f4; --pcb: #0b4f30;
+  --glow: none;
+}

@@ -1,0 +1,87 @@
+/* ==========================================================
+   CHIPFORGE DESIGN SYSTEM — components
+   ========================================================== */
+.px-panel {
+  background: var(--paper);
+  color: var(--text);
+  border: var(--border-w) solid var(--ink);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow), var(--bevel);
+  padding: var(--space-3);
+  position: relative;
+}
+.px-panel__title {
+  font-size: var(--fs-sm);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 0 0 var(--space-3);
+  display: flex; align-items: center; gap: var(--space-2);
+}
+.px-panel__title::before { content: ''; width: 8px; height: 8px; background: var(--primary); box-shadow: 2px 2px 0 var(--ink); }
+
+.px-btn {
+  font: inherit; font-size: var(--fs-sm);
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
+  padding: 10px 14px;
+  color: var(--btn-ink, var(--text));
+  background: var(--btn-bg, var(--paper-2));
+  border: var(--border-w) solid var(--ink);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow), var(--bevel);
+  cursor: pointer; user-select: none;
+  transition: transform var(--dur-fast), box-shadow var(--dur-fast), filter var(--dur-fast);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.px-btn:hover { filter: brightness(1.08); }
+.px-btn:active, .px-btn[aria-pressed='true'] { transform: translate(3px, 3px); box-shadow: 1px 1px 0 var(--ink), var(--bevel); }
+.px-btn:disabled { opacity: .5; cursor: not-allowed; }
+.px-btn:focus-visible { outline: 3px dashed var(--accent); outline-offset: 3px; }
+.px-btn--primary { --btn-bg: var(--primary); --btn-ink: var(--primary-ink); }
+.px-btn--accent { --btn-bg: var(--accent); --btn-ink: var(--accent-ink); }
+.px-btn--ok { --btn-bg: var(--ok); --btn-ink: var(--ink); }
+.px-btn--ghost { --btn-bg: transparent; box-shadow: none; }
+.px-btn--sm { padding: 6px 8px; font-size: var(--fs-xs); }
+.px-btn--icon { padding: 8px; min-width: 38px; }
+
+.px-badge {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: var(--fs-xs);
+  padding: 4px 8px;
+  background: var(--badge-bg, var(--ink));
+  color: var(--badge-ink, var(--text-inv));
+  border-radius: var(--radius);
+  text-transform: uppercase;
+}
+.px-badge--ok { --badge-bg: var(--ok); --badge-ink: var(--ink); }
+.px-badge--danger { --badge-bg: var(--danger); --badge-ink: #fff; }
+
+.px-input, .px-select, .px-code {
+  font: inherit; font-size: var(--fs-sm);
+  width: 100%;
+  background: var(--input-bg, #fff);
+  color: var(--text);
+  border: var(--border-w) solid var(--ink);
+  border-radius: var(--radius);
+  padding: 8px;
+  box-shadow: inset 3px 3px 0 rgba(0,0,0,.15);
+}
+.px-code {
+  font-family: var(--font-term); font-size: 20px; line-height: 1.1;
+  background: #0b0f0c; color: #7dff8f; min-height: 190px; resize: vertical;
+  caret-color: var(--accent); tab-size: 2;
+}
+
+.px-kbd {
+  font-size: var(--fs-xs); padding: 2px 5px;
+  border: 2px solid var(--ink); border-bottom-width: 4px; border-radius: 4px;
+  background: var(--paper-2);
+}
+.px-meter { height: 14px; border: var(--border-w) solid var(--ink); background: rgba(0,0,0,.25); border-radius: var(--radius); overflow: hidden; }
+.px-meter > i { display: block; height: 100%; background: repeating-linear-gradient(90deg, var(--ok) 0 8px, color-mix(in srgb, var(--ok) 70%, #000) 8px 10px); }
+
+.px-star { color: var(--accent); filter: drop-shadow(2px 2px 0 var(--ink)); }
+.px-star--off { color: rgba(0,0,0,.25); filter: none; }
+
+.px-dialog-backdrop { position: fixed; inset: 0; background: rgba(5, 4, 20, .6); display: grid; place-items: center; z-index: 50; }
+.px-dialog { width: min(720px, 92vw); max-height: 88vh; overflow: auto; }

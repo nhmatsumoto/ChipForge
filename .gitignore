@@ -155,3 +155,10 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# ChipForge local files
+.aws/
+.codex/
+.agents/
+dist/
+*.tsbuildinfo
