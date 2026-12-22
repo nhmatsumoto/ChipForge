@@ -1,0 +1,887 @@
+{
+  "schema_version": "1.0",
+  "idioma": "pt-BR",
+  "total_componentes": 47,
+  "escopo": "Componentes, famílias, módulos e elementos auxiliares; categorias podem se sobrepor.",
+  "componentes": [
+    {
+      "id": 1,
+      "nome": "Resistores",
+      "categoria": "passivos",
+      "descricao": "Limitam corrente, dividem tensão e dissipam energia.",
+      "unidades": [
+        "Ω"
+      ],
+      "tipos_ou_modelos": [
+        "Resistor fixo",
+        "Shunt",
+        "NTC",
+        "PTC",
+        "LDR"
+      ],
+      "exemplos": [
+        "Limitação de corrente de LED"
+      ]
+    },
+    {
+      "id": 2,
+      "nome": "Capacitores",
+      "categoria": "passivos",
+      "descricao": "Armazenam energia em campo elétrico.",
+      "unidades": [
+        "F"
+      ],
+      "tipos_ou_modelos": [
+        "Cerâmico",
+        "Eletrolítico",
+        "Filme",
+        "Tântalo",
+        "Supercapacitor",
+        "Variável"
+      ],
+      "exemplos": [
+        "Filtragem e desacoplamento"
+      ]
+    },
+    {
+      "id": 3,
+      "nome": "Diodos",
+      "categoria": "semicondutores",
+      "descricao": "Conduzem preferencialmente em um sentido.",
+      "unidades": [
+        "V",
+        "A"
+      ],
+      "tipos_ou_modelos": [
+        "Retificador",
+        "Zener",
+        "Schottky",
+        "LED",
+        "Fotodiodo",
+        "TVS",
+        "Varicap",
+        "PIN"
+      ],
+      "exemplos": [
+        "Retificação"
+      ]
+    },
+    {
+      "id": 4,
+      "nome": "Transistores",
+      "categoria": "semicondutores",
+      "descricao": "Amplificam sinais ou atuam como chaves.",
+      "unidades": [
+        "V",
+        "A",
+        "W"
+      ],
+      "tipos_ou_modelos": [
+        "BJT NPN",
+        "BJT PNP",
+        "MOSFET N",
+        "MOSFET P",
+        "JFET",
+        "IGBT",
+        "Fototransistor"
+      ],
+      "exemplos": [
+        "Chaveamento eletrônico"
+      ]
+    },
+    {
+      "id": 5,
+      "nome": "Circuitos integrados",
+      "categoria": "circuitos_integrados",
+      "descricao": "Integram múltiplos componentes em um chip.",
+      "unidades": [
+        "V",
+        "A"
+      ],
+      "tipos_ou_modelos": [
+        "Analógico",
+        "Digital",
+        "Sinais mistos",
+        "RF"
+      ],
+      "exemplos": [
+        "Temporizador NE555"
+      ]
+    },
+    {
+      "id": 6,
+      "nome": "Indutores",
+      "categoria": "passivos",
+      "descricao": "Armazenam energia em campo magnético e se opõem a variações de corrente.",
+      "unidades": [
+        "H"
+      ],
+      "tipos_ou_modelos": [
+        "Núcleo de ar",
+        "Ferrite",
+        "Toroidal",
+        "Choque de modo comum"
+      ],
+      "exemplos": [
+        "Filtros de fontes"
+      ]
+    },
+    {
+      "id": 7,
+      "nome": "Relés",
+      "categoria": "controle",
+      "descricao": "Comutam circuitos por acionamento elétrico.",
+      "unidades": [
+        "V",
+        "A"
+      ],
+      "tipos_ou_modelos": [
+        "Eletromecânico",
+        "SSR",
+        "Reed",
+        "Biestável"
+      ],
+      "exemplos": [
+        "Acionamento de cargas"
+      ]
+    },
+    {
+      "id": 8,
+      "nome": "Sensores",
+      "categoria": "sensoriamento",
+      "descricao": "Convertem grandezas físicas em sinais elétricos.",
+      "unidades": [
+        "Dependente do sensor"
+      ],
+      "tipos_ou_modelos": [
+        "NTC",
+        "LDR",
+        "PIR",
+        "Hall",
+        "Capacitivo",
+        "Indutivo",
+        "Óptico",
+        "Ultrassônico"
+      ],
+      "exemplos": [
+        "Medição de temperatura"
+      ]
+    },
+    {
+      "id": 9,
+      "nome": "Transformadores",
+      "categoria": "passivos",
+      "descricao": "Transferem energia por indução eletromagnética.",
+      "unidades": [
+        "V",
+        "VA"
+      ],
+      "tipos_ou_modelos": [
+        "Isolador",
+        "Elevador",
+        "Abaixador"
+      ],
+      "exemplos": [
+        "Fontes AC-DC"
+      ]
+    },
+    {
+      "id": 10,
+      "nome": "Fusíveis",
+      "categoria": "protecao",
+      "descricao": "Interrompem sobrecorrentes conforme sua curva de atuação.",
+      "unidades": [
+        "A",
+        "V"
+      ],
+      "tipos_ou_modelos": [
+        "Vidro",
+        "Cerâmico",
+        "Rápido",
+        "Retardado"
+      ],
+      "exemplos": [
+        "Proteção de fontes"
+      ]
+    },
+    {
+      "id": 11,
+      "nome": "Potenciômetros e trimpots",
+      "categoria": "passivos",
+      "descricao": "Permitem ajustar resistência ou dividir tensão.",
+      "unidades": [
+        "Ω"
+      ],
+      "tipos_ou_modelos": [
+        "Rotativo",
+        "Deslizante",
+        "Trimpot"
+      ],
+      "exemplos": [
+        "Controle de volume"
+      ]
+    },
+    {
+      "id": 12,
+      "nome": "Interruptores e botões",
+      "categoria": "eletromecanicos",
+      "descricao": "Abrem, fecham ou alternam conexões.",
+      "unidades": [
+        "V",
+        "A"
+      ],
+      "tipos_ou_modelos": [
+        "SPST",
+        "SPDT",
+        "DPDT",
+        "NA",
+        "NF"
+      ],
+      "exemplos": [
+        "Entrada manual"
+      ]
+    },
+    {
+      "id": 13,
+      "nome": "Cristais e ressonadores",
+      "categoria": "passivos",
+      "descricao": "Estabelecem frequências estáveis em osciladores.",
+      "unidades": [
+        "Hz"
+      ],
+      "tipos_ou_modelos": [
+        "Quartzo",
+        "Cerâmico"
+      ],
+      "exemplos": [
+        "Clock de microcontrolador"
+      ]
+    },
+    {
+      "id": 14,
+      "nome": "Reguladores de tensão",
+      "categoria": "alimentacao",
+      "descricao": "Mantêm a tensão de saída dentro de limites.",
+      "unidades": [
+        "V",
+        "A"
+      ],
+      "tipos_ou_modelos": [
+        "Linear",
+        "LDO",
+        "Chaveado"
+      ],
+      "exemplos": [
+        "LM7805",
+        "LM317",
+        "AMS1117"
+      ]
+    },
+    {
+      "id": 15,
+      "nome": "Amplificadores operacionais",
+      "categoria": "analogicos",
+      "descricao": "Amplificam a diferença de tensão entre entradas.",
+      "unidades": [
+        "V",
+        "Hz"
+      ],
+      "tipos_ou_modelos": [
+        "LM358",
+        "LM741",
+        "TL072"
+      ],
+      "exemplos": [
+        "Amplificação de sensores"
+      ]
+    },
+    {
+      "id": 16,
+      "nome": "Optoacopladores",
+      "categoria": "isolamento",
+      "descricao": "Transferem sinais por luz com isolamento galvânico.",
+      "unidades": [
+        "V",
+        "A"
+      ],
+      "tipos_ou_modelos": [
+        "PC817",
+        "4N35"
+      ],
+      "exemplos": [
+        "Interface industrial"
+      ]
+    },
+    {
+      "id": 17,
+      "nome": "Tiristores SCR",
+      "categoria": "semicondutores",
+      "descricao": "Permanecem conduzindo após disparo enquanto a corrente supera a de manutenção.",
+      "unidades": [
+        "V",
+        "A"
+      ],
+      "tipos_ou_modelos": [
+        "SCR"
+      ],
+      "exemplos": [
+        "Retificação controlada"
+      ]
+    },
+    {
+      "id": 18,
+      "nome": "TRIACs",
+      "categoria": "semicondutores",
+      "descricao": "Controlam corrente alternada nos dois sentidos.",
+      "unidades": [
+        "V",
+        "A"
+      ],
+      "tipos_ou_modelos": [
+        "BT136",
+        "BTA16"
+      ],
+      "exemplos": [
+        "Dimmer"
+      ]
+    },
+    {
+      "id": 19,
+      "nome": "IGBTs",
+      "categoria": "semicondutores",
+      "descricao": "Realizam chaveamento de potência com porta isolada.",
+      "unidades": [
+        "V",
+        "A",
+        "W"
+      ],
+      "tipos_ou_modelos": [
+        "IGBT discreto",
+        "Módulo IGBT"
+      ],
+      "exemplos": [
+        "Inversor de frequência"
+      ]
+    },
+    {
+      "id": 20,
+      "nome": "Comparadores de tensão",
+      "categoria": "analogicos",
+      "descricao": "Comparam tensões e alteram o estado da saída.",
+      "unidades": [
+        "V",
+        "Hz"
+      ],
+      "tipos_ou_modelos": [
+        "LM393",
+        "LM311"
+      ],
+      "exemplos": [
+        "Detecção de limiar"
+      ]
+    },
+    {
+      "id": 21,
+      "nome": "Varistores MOV",
+      "categoria": "protecao",
+      "descricao": "Limitam surtos por resistência dependente da tensão.",
+      "unidades": [
+        "V",
+        "J"
+      ],
+      "tipos_ou_modelos": [
+        "MOV"
+      ],
+      "exemplos": [
+        "Proteção contra surtos"
+      ]
+    },
+    {
+      "id": 22,
+      "nome": "Diodos TVS",
+      "categoria": "protecao",
+      "descricao": "Limitam sobretensões transitórias.",
+      "unidades": [
+        "V",
+        "W"
+      ],
+      "tipos_ou_modelos": [
+        "Unidirecional",
+        "Bidirecional"
+      ],
+      "exemplos": [
+        "Proteção ESD"
+      ]
+    },
+    {
+      "id": 23,
+      "nome": "Fusíveis rearmáveis PPTC",
+      "categoria": "protecao",
+      "descricao": "Aumentam resistência com aquecimento por sobrecorrente.",
+      "unidades": [
+        "A",
+        "V"
+      ],
+      "tipos_ou_modelos": [
+        "PPTC"
+      ],
+      "exemplos": [
+        "Proteção USB"
+      ]
+    },
+    {
+      "id": 24,
+      "nome": "Ferrites",
+      "categoria": "passivos",
+      "descricao": "Atenuam interferências de alta frequência.",
+      "unidades": [
+        "Ω",
+        "Hz"
+      ],
+      "tipos_ou_modelos": [
+        "Ferrite bead",
+        "Núcleo de ferrite"
+      ],
+      "exemplos": [
+        "Supressão EMI"
+      ]
+    },
+    {
+      "id": 25,
+      "nome": "Portas lógicas",
+      "categoria": "digital",
+      "descricao": "Implementam operações booleanas.",
+      "unidades": [
+        "V",
+        "Hz"
+      ],
+      "tipos_ou_modelos": [
+        "AND",
+        "OR",
+        "NOT",
+        "NAND",
+        "NOR",
+        "XOR",
+        "XNOR"
+      ],
+      "exemplos": [
+        "74HC00",
+        "74HC08",
+        "74HC32"
+      ]
+    },
+    {
+      "id": 26,
+      "nome": "Flip-flops e latches",
+      "categoria": "digital",
+      "descricao": "Armazenam estados binários.",
+      "unidades": [
+        "V",
+        "Hz"
+      ],
+      "tipos_ou_modelos": [
+        "SR",
+        "D",
+        "JK",
+        "T"
+      ],
+      "exemplos": [
+        "74HC74"
+      ]
+    },
+    {
+      "id": 27,
+      "nome": "Registradores de deslocamento",
+      "categoria": "digital",
+      "descricao": "Armazenam e deslocam bits.",
+      "unidades": [
+        "bits",
+        "Hz"
+      ],
+      "tipos_ou_modelos": [
+        "SISO",
+        "SIPO",
+        "PISO",
+        "PIPO"
+      ],
+      "exemplos": [
+        "74HC595"
+      ]
+    },
+    {
+      "id": 28,
+      "nome": "Multiplexadores e demultiplexadores",
+      "categoria": "digital",
+      "descricao": "Selecionam ou distribuem sinais entre canais.",
+      "unidades": [
+        "canais",
+        "Hz"
+      ],
+      "tipos_ou_modelos": [
+        "74HC151",
+        "74HC4051"
+      ],
+      "exemplos": [
+        "Seleção de sensores"
+      ]
+    },
+    {
+      "id": 29,
+      "nome": "Microcontroladores MCU",
+      "categoria": "processamento",
+      "descricao": "Integram processador, memória e periféricos.",
+      "unidades": [
+        "Hz",
+        "bits"
+      ],
+      "tipos_ou_modelos": [
+        "ATmega328P",
+        "ESP32",
+        "STM32",
+        "RP2040"
+      ],
+      "exemplos": [
+        "Robótica"
+      ]
+    },
+    {
+      "id": 30,
+      "nome": "Microprocessadores MPU",
+      "categoria": "processamento",
+      "descricao": "Executam instruções computacionais.",
+      "unidades": [
+        "Hz",
+        "bits"
+      ],
+      "tipos_ou_modelos": [
+        "ARM",
+        "RISC-V",
+        "x86"
+      ],
+      "exemplos": [
+        "Linux embarcado"
+      ]
+    },
+    {
+      "id": 31,
+      "nome": "Memórias eletrônicas",
+      "categoria": "digital",
+      "descricao": "Armazenam dados e instruções.",
+      "unidades": [
+        "bits",
+        "bytes"
+      ],
+      "tipos_ou_modelos": [
+        "SRAM",
+        "DRAM",
+        "ROM",
+        "EEPROM",
+        "Flash",
+        "FRAM"
+      ],
+      "exemplos": [
+        "Armazenamento de firmware"
+      ]
+    },
+    {
+      "id": 32,
+      "nome": "FPGAs e CPLDs",
+      "categoria": "digital",
+      "descricao": "Implementam lógica digital configurável em hardware.",
+      "unidades": [
+        "Hz",
+        "recursos lógicos"
+      ],
+      "tipos_ou_modelos": [
+        "FPGA",
+        "CPLD"
+      ],
+      "exemplos": [
+        "Processamento paralelo"
+      ]
+    },
+    {
+      "id": 33,
+      "nome": "Conversores ADC",
+      "categoria": "sinais_mistos",
+      "descricao": "Convertem sinais analógicos em valores digitais.",
+      "unidades": [
+        "bits",
+        "S/s"
+      ],
+      "tipos_ou_modelos": [
+        "SAR",
+        "Delta-sigma",
+        "Flash"
+      ],
+      "exemplos": [
+        "ADS1115"
+      ]
+    },
+    {
+      "id": 34,
+      "nome": "Conversores DAC",
+      "categoria": "sinais_mistos",
+      "descricao": "Convertem valores digitais em sinais analógicos.",
+      "unidades": [
+        "bits",
+        "S/s"
+      ],
+      "tipos_ou_modelos": [
+        "R-2R",
+        "Delta-sigma"
+      ],
+      "exemplos": [
+        "MCP4725"
+      ]
+    },
+    {
+      "id": 35,
+      "nome": "Motores elétricos",
+      "categoria": "atuadores",
+      "descricao": "Convertem energia elétrica em movimento.",
+      "unidades": [
+        "V",
+        "A",
+        "rpm",
+        "N·m"
+      ],
+      "tipos_ou_modelos": [
+        "DC",
+        "BLDC",
+        "Passo",
+        "Servo"
+      ],
+      "exemplos": [
+        "Robótica"
+      ]
+    },
+    {
+      "id": 36,
+      "nome": "Solenoides",
+      "categoria": "atuadores",
+      "descricao": "Produzem movimento por campo magnético.",
+      "unidades": [
+        "V",
+        "A",
+        "N"
+      ],
+      "tipos_ou_modelos": [
+        "Linear",
+        "Rotativo"
+      ],
+      "exemplos": [
+        "Válvula industrial"
+      ]
+    },
+    {
+      "id": 37,
+      "nome": "Componentes piezoelétricos",
+      "categoria": "transdutores",
+      "descricao": "Convertem energia mecânica em elétrica ou vice-versa.",
+      "unidades": [
+        "Hz",
+        "V"
+      ],
+      "tipos_ou_modelos": [
+        "Disco piezo",
+        "Transdutor ultrassônico"
+      ],
+      "exemplos": [
+        "Buzzer"
+      ]
+    },
+    {
+      "id": 38,
+      "nome": "Displays",
+      "categoria": "saida",
+      "descricao": "Apresentam informações visualmente.",
+      "unidades": [
+        "pixels",
+        "V"
+      ],
+      "tipos_ou_modelos": [
+        "LCD",
+        "OLED",
+        "TFT",
+        "E-Ink",
+        "Sete segmentos"
+      ],
+      "exemplos": [
+        "Interface de equipamento"
+      ]
+    },
+    {
+      "id": 39,
+      "nome": "Drivers de potência",
+      "categoria": "controle",
+      "descricao": "Acionam cargas a partir de sinais de controle.",
+      "unidades": [
+        "V",
+        "A"
+      ],
+      "tipos_ou_modelos": [
+        "L298N",
+        "TB6612FNG",
+        "DRV8825"
+      ],
+      "exemplos": [
+        "Controle de motores"
+      ]
+    },
+    {
+      "id": 40,
+      "nome": "Conversores DC-DC",
+      "categoria": "alimentacao",
+      "descricao": "Convertem uma tensão contínua em outra.",
+      "unidades": [
+        "V",
+        "A",
+        "W"
+      ],
+      "tipos_ou_modelos": [
+        "Buck",
+        "Boost",
+        "Buck-Boost",
+        "SEPIC",
+        "Flyback"
+      ],
+      "exemplos": [
+        "LM2596"
+      ]
+    },
+    {
+      "id": 41,
+      "nome": "Pontes retificadoras",
+      "categoria": "alimentacao",
+      "descricao": "Convertem CA em CC pulsante.",
+      "unidades": [
+        "V",
+        "A"
+      ],
+      "tipos_ou_modelos": [
+        "Monofásica",
+        "Trifásica"
+      ],
+      "exemplos": [
+        "Fonte AC-DC"
+      ]
+    },
+    {
+      "id": 42,
+      "nome": "Transceptores de comunicação",
+      "categoria": "comunicacao",
+      "descricao": "Adaptam sinais para transmissão e recepção de dados.",
+      "unidades": [
+        "V",
+        "bit/s"
+      ],
+      "tipos_ou_modelos": [
+        "MAX485",
+        "MCP2551",
+        "MAX232"
+      ],
+      "exemplos": [
+        "RS-485",
+        "CAN",
+        "RS-232"
+      ]
+    },
+    {
+      "id": 43,
+      "nome": "Conversores de nível lógico",
+      "categoria": "comunicacao",
+      "descricao": "Adaptam níveis de tensão lógica.",
+      "unidades": [
+        "V",
+        "Hz"
+      ],
+      "tipos_ou_modelos": [
+        "Unidirecional",
+        "Bidirecional"
+      ],
+      "exemplos": [
+        "Interface 3,3 V e 5 V"
+      ]
+    },
+    {
+      "id": 44,
+      "nome": "Antenas",
+      "categoria": "comunicacao",
+      "descricao": "Convertem sinais de RF em ondas eletromagnéticas e vice-versa.",
+      "unidades": [
+        "Hz",
+        "dBi",
+        "Ω"
+      ],
+      "tipos_ou_modelos": [
+        "PCB",
+        "Cerâmica",
+        "Dipolo"
+      ],
+      "exemplos": [
+        "Wi-Fi",
+        "Bluetooth",
+        "GPS",
+        "LoRa"
+      ]
+    },
+    {
+      "id": 45,
+      "nome": "Pilhas e baterias",
+      "categoria": "alimentacao",
+      "descricao": "Convertem energia química em elétrica.",
+      "unidades": [
+        "V",
+        "Ah",
+        "Wh"
+      ],
+      "tipos_ou_modelos": [
+        "Alcalina",
+        "Li-ion",
+        "LiPo",
+        "NiMH",
+        "LiFePO4"
+      ],
+      "exemplos": [
+        "Alimentação portátil"
+      ]
+    },
+    {
+      "id": 46,
+      "nome": "Conectores e terminais",
+      "categoria": "interconexao",
+      "descricao": "Estabelecem conexões elétricas removíveis.",
+      "unidades": [
+        "V",
+        "A"
+      ],
+      "tipos_ou_modelos": [
+        "JST",
+        "USB",
+        "Bornes",
+        "Headers",
+        "Coaxial"
+      ],
+      "exemplos": [
+        "Conexão entre placas"
+      ]
+    },
+    {
+      "id": 47,
+      "nome": "Dissipadores térmicos",
+      "categoria": "gestao_termica",
+      "descricao": "Transferem calor para o ambiente.",
+      "unidades": [
+        "°C/W"
+      ],
+      "tipos_ou_modelos": [
+        "Passivo",
+        "Com ventilação"
+      ],
+      "exemplos": [
+        "Refrigeração de transistores"
+      ]
+    }
+  ]
+}

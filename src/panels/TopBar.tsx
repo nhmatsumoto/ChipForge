@@ -1,3 +1,4 @@
+import { Catalog } from './Catalog';
 import { motion } from 'motion/react';
 import { Button, Stars } from '../design/ui';
 
@@ -26,6 +27,7 @@ export function TopBar({ mode, onMode, stars, maxStars, muted, onMute, onHelp }:
       <div className="tabs" style={{ marginLeft: 'auto' }}>
         <Button active={mode === 'mission'} variant={mode === 'mission' ? 'primary' : 'default'} onClick={() => onMode('mission')}>▶ Missões</Button>
         <Button active={mode === 'sandbox'} variant={mode === 'sandbox' ? 'accent' : 'default'} onClick={() => onMode('sandbox')}>✎ Livre</Button>
+        <Catalog />
       </div>
 
       <div className="hud">
