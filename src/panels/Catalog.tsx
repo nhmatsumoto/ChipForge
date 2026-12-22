@@ -23,6 +23,32 @@ const entries = catalog.componentes.map(component => ({
     ...component.unidades, ...component.tipos_ou_modelos, ...component.exemplos].join(' ')),
 }));
 
+type CatalogEntry = (typeof catalog.componentes)[number];
+
+function ComponentDetails({ component: c }: { component: CatalogEntry }) {
+  return <>
+    <p>{c.descricao}</p>
+    <dl>
+      <dt>Unidades</dt><dd>{c.unidades.join(', ')}</dd>
+      <dt>Tipos ou modelos</dt><dd>{c.tipos_ou_modelos.join(', ')}</dd>
+      <dt>Exemplos</dt><dd>{c.exemplos.join(' · ')}</dd>
+    </dl>
+  </>;
+}
+
+export function ToolboxCatalog() {
+  return <section className="toolbox-catalog" aria-labelledby="toolbox-catalog-heading">
+    <h3 className="group-title" id="toolbox-catalog-heading">Catálogo · {catalog.componentes.length} componentes</h3>
+    <div className="parts-scroll">
+      {catalog.componentes.map(component => <details key={component.id}>
+        <summary>{component.nome}</summary>
+        <small>{categoryNames[component.categoria]}</small>
+        <ComponentDetails component={component} />
+      </details>)}
+    </div>
+  </section>;
+}
+
 export function Catalog() {
   const dialog = useRef<HTMLDialogElement>(null);
   const [query, setQuery] = useState('');
@@ -53,12 +79,7 @@ export function Catalog() {
         {matches.map(({ component: c }) => <article key={c.id}>
           <small>{categoryNames[c.categoria]}</small>
           <h3>{c.nome}</h3>
-          <p>{c.descricao}</p>
-          <dl>
-            <dt>Unidades</dt><dd>{c.unidades.join(', ')}</dd>
-            <dt>Tipos ou modelos</dt><dd>{c.tipos_ou_modelos.join(', ')}</dd>
-            <dt>Exemplos</dt><dd>{c.exemplos.join(' · ')}</dd>
-          </dl>
+          <ComponentDetails component={c} />
         </article>)}
         {matches.length === 0 && <p>Nenhum componente corresponde à busca.</p>}
       </section>

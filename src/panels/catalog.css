@@ -24,3 +24,16 @@
   .topbar { flex-wrap: wrap; }
   .catalog-filters { grid-template-columns: 1fr; }
 }
+
+.toolbox-palette { flex: 3 1 0; }
+.toolbox-catalog { flex: 2 1 0; min-height: 0; display: flex; flex-direction: column; border-top: 2px solid var(--ink); }
+.toolbox-catalog details { font: 17px/1.25 var(--font-term); border-bottom: 1px solid var(--paper-2); }
+.toolbox-catalog summary { cursor: pointer; padding: 5px 2px; }
+.toolbox-catalog details[open] summary { font-weight: bold; }
+.toolbox-catalog p, .toolbox-catalog dl { margin: 4px 0 8px; }
+.toolbox-catalog dt { font-weight: bold; }
+.toolbox-catalog dd { margin: 0 0 4px; }
+@media (max-height: 650px) {
+  .toolbox { overflow: auto; }
+  .toolbox-palette, .toolbox-catalog { flex: none; max-height: 240px; }
+}

@@ -6,6 +6,7 @@ import { PALETTE, partDef, defaultProps } from '../engine/parts';
 import { PartView } from '../board/PartView';
 import type { Action } from '../store';
 import { Panel, Kbd } from '../design/ui';
+import { ToolboxCatalog } from './Catalog';
 import { sfx } from '../sfx';
 
 function Thumb({ kind }: { kind: Kind }) {
@@ -38,7 +39,7 @@ export function Toolbox({ tool, dispatch, allowed }: { tool: Tool; dispatch: Dis
         ))}
       </div>
       <p className="wire-tip">▣ Peças: escolha uma e clique no quadro (<b>Shift</b>+clique coloca várias).<br />〰 Fios: <b>clique</b> num pino para ligar ao mais próximo, ou <b>arraste</b> de um pino a outro.</p>
-      <div className="parts-scroll">
+      <div className="parts-scroll toolbox-palette" aria-label="Peças da simulação" role="region">
         {groups.map((g) => (
           <div key={g}>
             <h3 className="group-title">{g}</h3>
@@ -62,6 +63,7 @@ export function Toolbox({ tool, dispatch, allowed }: { tool: Tool; dispatch: Dis
           </div>
         ))}
       </div>
+      <ToolboxCatalog />
     </Panel>
   );
 }
